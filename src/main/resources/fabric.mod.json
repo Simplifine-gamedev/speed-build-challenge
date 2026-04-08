@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "speed-build-challenge",
+  "version": "1.0.0",
+  "name": "Speed Build Challenge",
+  "description": "Timed building challenges with ghost outlines and scoring",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.orca.speedbuildchallenge.SpeedBuildChallengeMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
